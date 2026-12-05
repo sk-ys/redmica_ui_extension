@@ -10,6 +10,10 @@ en:
       label_total_substract_closed_line: Total - Closed
       label_open_line: Open
     mermaid_macro:
+      label_settings: Mermaid Macro Settings
       label_enable: Add a mermaid macro to use the mermaid syntax in the wiki
+      label_enable_icon_pack_fa: Enable Font Awesome icon pack (fa)
+      label_enable_icon_pack_mdi: Enable Material Design Icons pack (mdi)
+      label_enable_icon_pack_logos: Enable Logos icon pack (logos)
     preview_attachment:
       label_enable: Make attachments previewable

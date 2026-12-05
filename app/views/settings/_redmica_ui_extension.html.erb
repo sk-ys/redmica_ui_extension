@@ -13,14 +13,15 @@
   <%= hidden_field_tag 'settings[preview_attachment][enabled]', 0 %>
   <%= check_box_tag('settings[preview_attachment][enabled]', 1, Setting.enabled_redmica_ui_extension_feature?('preview_attachment')) %>
 </p>
-<p>
-  <%# The feature to turn off mermaid macros is difficult to implement and will not be addressed. %>
-  <%# Show a disabled: true checkbox to indicate the existence of the feature %>
-  <%= label_tag('settings[mermaid_macro][enabled]', I18n.t('redmica_ui_extension.mermaid_macro.label_enable')) %>
-  <%= check_box_tag('settings[mermaid_macro][enabled]', 1, Setting.enabled_redmica_ui_extension_feature?('mermaid_macro'), { disabled: true }) %>
-
-  <div class='wiki'>
-    <%= l(:label_example) %>:
+<fieldset class="mermaid-macro-settings">
+  <legend><%= I18n.t('redmica_ui_extension.mermaid_macro.label_settings') %></legend>
+  <p>
+    <%# The feature to turn off mermaid macros is difficult to implement and will not be addressed. %>
+    <%# Show a disabled: true checkbox to indicate the existence of the feature %>
+    <%= label_tag('settings[mermaid_macro][enabled]', I18n.t('redmica_ui_extension.mermaid_macro.label_enable')) %>
+    <%= check_box_tag('settings[mermaid_macro][enabled]', 1, Setting.enabled_redmica_ui_extension_feature?('mermaid_macro'), { disabled: true }) %>
+    <div class='wiki'>
+      <%= l(:label_example) %>:
 <pre>
 {{mermaid
 erDiagram
@@ -31,4 +32,20 @@ erDiagram
 </pre>
     <%= link_to "Mermaid's Syntax", 'https://mermaid-js.github.io/mermaid/#/./n00b-syntaxReference' %>
   </div>
-</p>
+  </p>
+  <p>
+    <%= label_tag('settings[mermaid_icon_pack_fa][enabled]', I18n.t('redmica_ui_extension.mermaid_macro.label_enable_icon_pack_fa')) %>
+    <%= hidden_field_tag 'settings[mermaid_icon_pack_fa][enabled]', 0 %>
+    <%= check_box_tag('settings[mermaid_icon_pack_fa][enabled]', 1, Setting.enabled_redmica_ui_extension_feature?('mermaid_icon_pack_fa')) %>
+  </p>
+  <p>
+    <%= label_tag('settings[mermaid_icon_pack_mdi][enabled]', I18n.t('redmica_ui_extension.mermaid_macro.label_enable_icon_pack_mdi')) %>
+    <%= hidden_field_tag 'settings[mermaid_icon_pack_mdi][enabled]', 0 %>
+    <%= check_box_tag('settings[mermaid_icon_pack_mdi][enabled]', 1, Setting.enabled_redmica_ui_extension_feature?('mermaid_icon_pack_mdi')) %>
+  </p>
+  <p>
+    <%= label_tag('settings[mermaid_icon_pack_logos][enabled]', I18n.t('redmica_ui_extension.mermaid_macro.label_enable_icon_pack_logos')) %>
+    <%= hidden_field_tag 'settings[mermaid_icon_pack_logos][enabled]', 0 %>
+    <%= check_box_tag('settings[mermaid_icon_pack_logos][enabled]', 1, Setting.enabled_redmica_ui_extension_feature?('mermaid_icon_pack_logos')) %>
+  </p>
+</fieldset>

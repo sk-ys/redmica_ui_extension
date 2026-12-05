@@ -10,6 +10,9 @@ ja:
       label_total_substract_closed_line: 合計 - 完了
       label_open_line: 未完了
     mermaid_macro:
+      label_settings: Mermaidマクロ設定
       label_enable: Wikiでmermaid記法を使うためのmermaidマクロを追加
+      label_enable_icon_pack_fa: Font Awesomeアイコンパック（fa）を有効化
+      label_enable_icon_pack_mdi: Material Design Iconsアイコンパック（mdi）を有効化
     preview_attachment:
       label_enable: 添付ファイルをプレビュー可能にする

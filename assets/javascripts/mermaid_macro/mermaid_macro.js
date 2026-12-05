@@ -57,6 +57,10 @@ function registerMermaidIconPacks() {
     addIconPackToList(iconPacks, "mdi");
   }
 
+  if (mermaidMacroScript?.dataset.iconPackLogosEnabled !== "0") {
+    addIconPackToList(iconPacks, "logos");
+  }
+
   if (iconPacks.length === 0) return;
 
   mermaid.registerIconPacks(iconPacks);

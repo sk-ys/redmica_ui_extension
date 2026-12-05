@@ -45,8 +45,8 @@ erDiagram
 
 **Warning: Mermaid macro does not support Internet Explorer.**
 
-This plugin also pre-registers the Material Design Icons (`mdi`) pack for Mermaid icon syntax.  
-You can turn the icon pack on/off in the plugin settings.
+This plugin also registers the Font Awesome (`fa`), Material Design Icons (`mdi`), and Logos (`logos`) packs for Mermaid icon syntax.  
+You can turn each icon pack on/off in the plugin settings.
 
 <kbd><img src="https://github.com/redmica/redmica_ui_extension/blob/images/demo_mermaid_macro.png" /></kbd>
 
@@ -89,6 +89,8 @@ $ RAILS_ENV=test bundle exec rake test TEST=plugins/redmica_ui_extension/test
   - mermaid.js includes code from DOMPurify, which is licensed under the Mozilla Public License Version 2.0 (MPL 2.0). See `LICENSE.MPL-2.0` for details.
 - @iconify-json/fa
   - icon pack data used for Mermaid architecture diagram `fa` icons.
+- @iconify-json/logos
+  - icon pack data used for Mermaid architecture diagram `logos` icons.
 - @iconify-json/mdi
   - icon pack data used for Mermaid `mdi` icon registration.
 - BigPicture.js 2.6.1

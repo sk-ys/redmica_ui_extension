@@ -43,4 +43,9 @@ erDiagram
     <%= hidden_field_tag 'settings[mermaid_icon_pack_mdi][enabled]', 0 %>
     <%= check_box_tag('settings[mermaid_icon_pack_mdi][enabled]', 1, Setting.enabled_redmica_ui_extension_feature?('mermaid_icon_pack_mdi')) %>
   </p>
+  <p>
+    <%= label_tag('settings[mermaid_icon_pack_logos][enabled]', I18n.t('redmica_ui_extension.mermaid_macro.label_enable_icon_pack_logos')) %>
+    <%= hidden_field_tag 'settings[mermaid_icon_pack_logos][enabled]', 0 %>
+    <%= check_box_tag('settings[mermaid_icon_pack_logos][enabled]', 1, Setting.enabled_redmica_ui_extension_feature?('mermaid_icon_pack_logos')) %>
+  </p>
 </fieldset>

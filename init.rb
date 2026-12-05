@@ -15,6 +15,7 @@ Redmine::Plugin.register :redmica_ui_extension do
                      'burndown_chart' => {'enabled' => 1},
                      'preview_attachment' => {'enabled' => 1},
                      'mermaid_icon_pack_fa' => {'enabled' => 1},
-                     'mermaid_icon_pack_mdi' => {'enabled' => 1}
+                     'mermaid_icon_pack_mdi' => {'enabled' => 1},
+                     'mermaid_icon_pack_logos' => {'enabled' => 1}
                      }, partial: 'settings/redmica_ui_extension'
 end

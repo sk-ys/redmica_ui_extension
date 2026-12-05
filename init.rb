@@ -14,8 +14,7 @@ Redmine::Plugin.register :redmica_ui_extension do
   settings default: {'searchable_selectbox' => {'enabled' => 1},
                      'burndown_chart' => {'enabled' => 1},
                      'preview_attachment' => {'enabled' => 1},
-                     'mermaid_icon_pack_fa' => {'enabled' => 1},
-                     'mermaid_icon_pack_mdi' => {'enabled' => 1},
-                     'mermaid_icon_pack_logos' => {'enabled' => 1}
-                     }, partial: 'settings/redmica_ui_extension'
+                     'mermaid_icon_pack_fa' => {'enabled' => 0},
+                     'mermaid_icon_pack_mdi' => {'enabled' => 0},
+                     'mermaid_icon_pack_logos' => {'enabled' => 0}}, partial: 'settings/redmica_ui_extension'
 end
